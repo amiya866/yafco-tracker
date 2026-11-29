@@ -1,6 +1,6 @@
 {
   "meta": {
-    "builtAt": "2026-11-28T08:27:27",
+    "builtAt": "2026-11-29T11:36:14",
     "sources": {
       "npi": "ok",
       "mhp": "ok",
@@ -11,7 +11,7 @@
       "lme_aluminum": "ok",
       "npi_price": "ok",
       "lme_nickel_stock": "ok",
-      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 22032 ms: Could not connect to server\r\n"
+      "power": "cached: GEM 下载失败: curl rc=7: curl: (7) Failed to connect to docs.google.com:443 over proxy 127.0.0.1 after 1 ms: Could not connect to server\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21756 ms: Could not connect to server\r\n"
     },
     "latestMetricDate": "2026-11-27"
   },
@@ -78,10 +78,10 @@
     },
     "lme_aluminum": {
       "label": "LME 铝 3M",
-      "date": "2026-11-26",
-      "value": 2808.5,
+      "date": "2026-11-27",
+      "value": 2788.5,
       "unit": "美元/吨",
-      "previous": 2751.0,
+      "previous": 2808.5,
       "source": "知几 API",
       "indicator": "FU00080250",
       "url": "https://zhiji-ai.xyz/"
