@@ -1,17 +1,17 @@
 {
   "meta": {
-    "builtAt": "2026-11-29T11:36:14",
+    "builtAt": "2026-11-30T08:34:18",
     "sources": {
-      "npi": "ok",
-      "mhp": "ok",
-      "matte": "ok",
+      "npi": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 3199 ms: Could not connect to server\r\n",
+      "mhp": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 3600 ms: Could not connect to server\r\n",
+      "matte": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 1770 ms: Could not connect to server\r\n",
       "aluminum_output": "ok",
       "alumina_output": "ok",
       "lme_nickel": "ok",
       "lme_aluminum": "ok",
       "npi_price": "ok",
       "lme_nickel_stock": "ok",
-      "power": "cached: GEM 下载失败: curl rc=7: curl: (7) Failed to connect to docs.google.com:443 over proxy 127.0.0.1 after 1 ms: Could not connect to server\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21756 ms: Could not connect to server\r\n"
+      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21483 ms: Could not connect to server\r\n"
     },
     "latestMetricDate": "2026-11-27"
   },
