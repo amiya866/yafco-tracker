@@ -1,19 +1,19 @@
 {
   "meta": {
-    "builtAt": "2026-11-30T08:34:18",
+    "builtAt": "2026-12-01T08:34:02",
     "sources": {
-      "npi": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 3199 ms: Could not connect to server\r\n",
-      "mhp": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 3600 ms: Could not connect to server\r\n",
-      "matte": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 1770 ms: Could not connect to server\r\n",
-      "aluminum_output": "ok",
-      "alumina_output": "ok",
-      "lme_nickel": "ok",
-      "lme_aluminum": "ok",
+      "npi": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 4169 ms: Could not connect to server\r\n",
+      "mhp": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 3921 ms: Could not connect to server\r\n",
+      "matte": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2807 ms: Could not connect to server\r\n",
+      "aluminum_output": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 9777 ms: Could not connect to server\r\n",
+      "alumina_output": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 7993 ms: Could not connect to server\r\n",
+      "lme_nickel": "cached: curl rc=6: curl: (6) Could not resolve host: zhiji-ai.xyz\r\n",
+      "lme_aluminum": "cached: curl rc=6: curl: (6) Could not resolve host: zhiji-ai.xyz\r\n",
       "npi_price": "ok",
       "lme_nickel_stock": "ok",
-      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21483 ms: Could not connect to server\r\n"
+      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21630 ms: Could not connect to server\r\n"
     },
-    "latestMetricDate": "2026-11-27"
+    "latestMetricDate": "2026-11-30"
   },
   "metrics": {
     "npi": {
@@ -88,7 +88,7 @@
     },
     "npi_price": {
       "label": "高镍生铁到厂价",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "value": 1050.0,
       "unit": "元/镍点",
       "previous": 1050.0,
@@ -98,7 +98,7 @@
     },
     "lme_nickel_stock": {
       "label": "LME 镍库存",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "value": 275604.0,
       "unit": "吨",
       "previous": 275604.0,
