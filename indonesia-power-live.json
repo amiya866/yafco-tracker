@@ -1,17 +1,17 @@
 {
   "meta": {
-    "builtAt": "2026-12-07T08:47:13",
+    "builtAt": "2026-12-11T08:35:03",
     "sources": {
-      "npi": "ok",
-      "mhp": "ok",
-      "matte": "ok",
-      "aluminum_output": "cached: a12817937 无数据: None",
-      "alumina_output": "cached: a12751079 无数据: None",
-      "lme_nickel": "ok",
-      "lme_aluminum": "ok",
-      "npi_price": "ok",
-      "lme_nickel_stock": "ok",
-      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21504 ms: Could not connect to server\r\n"
+      "npi": "cached: ID01002123 无数据: 总配额已用尽: 70000 次",
+      "mhp": "cached: ID01525680 无数据: 总配额已用尽: 70000 次",
+      "matte": "cached: ID01972383 无数据: 总配额已用尽: 70000 次",
+      "aluminum_output": "cached: a12817937 无数据: 总配额已用尽: 70000 次",
+      "alumina_output": "cached: a12751079 无数据: 总配额已用尽: 70000 次",
+      "lme_nickel": "cached: FU00014810 无数据: 总配额已用尽: 70000 次",
+      "lme_aluminum": "cached: FU00080250 无数据: 总配额已用尽: 70000 次",
+      "npi_price": "cached: ID00188192 无数据: 总配额已用尽: 70000 次",
+      "lme_nickel_stock": "cached: FU00014815 无数据: 总配额已用尽: 70000 次",
+      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21304 ms: Could not connect to server\r\n"
     },
     "latestMetricDate": "2026-12-04"
   },
