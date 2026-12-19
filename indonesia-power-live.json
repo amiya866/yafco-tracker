@@ -1,17 +1,17 @@
 {
   "meta": {
-    "builtAt": "2026-12-16T08:33:18",
+    "builtAt": "2026-12-19T15:24:10",
     "sources": {
-      "npi": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2467 ms: Could not connect to server\r\n",
-      "mhp": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2300 ms: Could not connect to server\r\n",
-      "matte": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2312 ms: Could not connect to server\r\n",
-      "aluminum_output": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2319 ms: Could not connect to server\r\n",
-      "alumina_output": "cached: curl rc=7: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2899 ms: Could not connect to server\r\n",
+      "npi": "cached: ID01002123 无数据: 总配额已用尽: 70000 次",
+      "mhp": "cached: ID01525680 无数据: 总配额已用尽: 70000 次",
+      "matte": "cached: ID01972383 无数据: 总配额已用尽: 70000 次",
+      "aluminum_output": "cached: a12817937 无数据: 总配额已用尽: 70000 次",
+      "alumina_output": "cached: a12751079 无数据: 总配额已用尽: 70000 次",
       "lme_nickel": "cached: FU00014810 无数据: 总配额已用尽: 70000 次",
       "lme_aluminum": "cached: FU00080250 无数据: 总配额已用尽: 70000 次",
       "npi_price": "cached: ID00188192 无数据: 总配额已用尽: 70000 次",
       "lme_nickel_stock": "cached: FU00014815 无数据: 总配额已用尽: 70000 次",
-      "power": "cached: GEM 下载失败: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n | curl rc=28: curl: (28) Failed to connect to docs.google.com:443 after 21738 ms: Could not connect to server\r\n"
+      "power": "cached: GEM 下载失败: curl rc=7: curl: (7) Failed to connect to docs.google.com:443 over proxy 127.0.0.1 after 4 ms: Could not connect to server\r\n | curl rc=35: curl: (35) Recv failure: Connection was reset\r\n"
     },
     "latestMetricDate": "2026-12-04"
   },
